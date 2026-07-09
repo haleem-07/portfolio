@@ -1,7 +1,9 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import emailjs from '@emailjs/browser'
 
 function App() {
+  const [menuOpen, setMenuOpen] = useState(false)
+
   useEffect(() => {
   emailjs.init('Ju2C8I3AF21InvYM8');
   // SCROLL PROGRESS
@@ -258,8 +260,23 @@ function App() {
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
       <span>Download Resume</span>
     </a>
+    <button id="nav-hamburger" className="nav-hamburger" aria-label="Toggle menu" onClick={() => setMenuOpen(o => !o)}>
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </nav>
+
+<div className={`mobile-menu${menuOpen ? ' open' : ''}`}>
+  <a href="#about" onClick={() => setMenuOpen(false)}><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>About</a>
+  <a href="#stack" onClick={() => setMenuOpen(false)}><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.77z"/></svg>Tech Stack</a>
+  <a href="#projects" onClick={() => setMenuOpen(false)}><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 00-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 012-3.95A12.88 12.88 0 0122 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 01-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>Projects</a>
+  <a href="#certs" onClick={() => setMenuOpen(false)}><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="8" r="6"/><path d="M9 14l-2 7 5-3 5 3-2-7"/></svg>Certifications</a>
+  <a href="#contact" onClick={() => setMenuOpen(false)}><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4a2 2 0 01-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>Contact</a>
+  <a href="https://drive.google.com/file/d/1_2aN96YdH5mxBo3o0K5Q_IicyMGKmwYi/view?usp=drivesdk" target="_blank" rel="noopener" className="mobile-menu-resume" onClick={() => setMenuOpen(false)}>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+    Download Resume
+  </a>
+</div>
 
 
 <div className="social-dock">
