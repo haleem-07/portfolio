@@ -613,6 +613,18 @@ footer a:hover{color:var(--text)}
   .stack-grid{grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px}
   .stack-card{padding:16px 10px}
   .contact-form{padding:24px}
+  .project-header{padding:20px 18px 18px;gap:14px}
+  .project-icon{width:42px;height:42px;font-size:19px;border-radius:11px}
+  .project-num{font-size:10px;letter-spacing:0.02em}
+  .project-title{font-size:19px;line-height:1.25;margin-bottom:8px}
+  .project-desc{font-size:13px;line-height:1.6}
+  .project-status{font-size:10px;padding:3px 8px;white-space:nowrap}
+  .project-body{padding:18px 18px 22px;gap:18px}
+  .features-list li{font-size:12.5px;padding:7px 0}
+  .project-tag{font-size:10px;padding:3px 8px}
+  .project-footer{padding:16px 18px}
+  .metric-item{padding:12px 14px}
+  .metric-value{font-size:17px}
 }
 
 .nav-hamburger{
