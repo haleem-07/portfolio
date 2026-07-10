@@ -250,9 +250,10 @@ function App() {
   <div className="nav-logo">MH<span>.</span></div>
   <ul className="nav-links">
     <li><a href="#about" data-section="about"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>About</a></li>
+    <li><a href="#experience" data-section="experience"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>Experience</a></li>
     <li><a href="#stack" data-section="stack"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.77z"/></svg>Tech Stack</a></li>
     <li><a href="#projects" data-section="projects"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 00-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 012-3.95A12.88 12.88 0 0122 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 01-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>Projects</a></li>
-    <li><a href="#certs" data-section="certs"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="8" r="6"/><path d="M9 14l-2 7 5-3 5 3-2-7"/></svg>Certifications</a></li>
+    <li><a href="#education" data-section="education"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="8" r="6"/><path d="M9 14l-2 7 5-3 5 3-2-7"/></svg>Education</a></li>
     <li><a href="#contact" data-section="contact"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4a2 2 0 01-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>Contact</a></li>
   </ul>
   <div className="nav-right">
@@ -268,9 +269,10 @@ function App() {
 
 <div className={`mobile-menu${menuOpen ? ' open' : ''}`}>
   <a href="#about" onClick={() => setMenuOpen(false)}><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>About</a>
+  <a href="#experience" onClick={() => setMenuOpen(false)}><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>Experience</a>
   <a href="#stack" onClick={() => setMenuOpen(false)}><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.77z"/></svg>Tech Stack</a>
   <a href="#projects" onClick={() => setMenuOpen(false)}><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 00-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 012-3.95A12.88 12.88 0 0122 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 01-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>Projects</a>
-  <a href="#certs" onClick={() => setMenuOpen(false)}><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="8" r="6"/><path d="M9 14l-2 7 5-3 5 3-2-7"/></svg>Certifications</a>
+  <a href="#education" onClick={() => setMenuOpen(false)}><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="8" r="6"/><path d="M9 14l-2 7 5-3 5 3-2-7"/></svg>Education</a>
   <a href="#contact" onClick={() => setMenuOpen(false)}><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4a2 2 0 01-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>Contact</a>
   <a href="https://drive.google.com/file/d/1_2aN96YdH5mxBo3o0K5Q_IicyMGKmwYi/view?usp=drivesdk" target="_blank" rel="noopener" className="mobile-menu-resume" onClick={() => setMenuOpen(false)}>
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
@@ -457,10 +459,63 @@ function App() {
       <div className="about-tags">
         <span className="about-tag">HackerRank Java Certified</span>
         <span className="about-tag">Software Engineering Certified</span>
+        <span className="about-tag">JPMorgan Chase Forage Simulation</span>
         <span className="about-tag">MCA 2026</span>
         <span className="about-tag">PAN India</span>
         <span className="about-tag">Open to Relocation</span>
       </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="experience">
+  <div className="grid-bg"></div>
+  <div className="section-label">Career So Far</div>
+  <h2 className="section-title fade-up">Experience</h2>
+  <p className="section-sub fade-up">Real-world engineering practice through a structured job simulation.</p>
+  <div className="project-card fade-up" style={{marginTop:'50px'}}>
+    <div className="project-header">
+      <div className="project-icon spring">🏦</div>
+      <div className="project-meta">
+        <div className="project-num">JPMorgan Chase &amp; Co. — Forage · July 2026</div>
+        <div className="project-title">Software Engineering Job Simulation</div>
+        <div className="project-desc">Remote · Completed a self-guided simulation modeled on real JPMorgan backend engineering tasks: Kafka integration, REST APIs, and persistence with Spring Boot.</div>
+      </div>
+      <div className="project-status">Completed</div>
+    </div>
+    <div className="project-body">
+      <div>
+        <ul className="features-list">
+          <li><span className="feature-dot"></span>Integrated Apache Kafka into a Spring Boot microservice to consume and deserialize high-volume transaction messages, and persisted validated transactions with Spring Data JPA and H2.</li>
+          <li><span className="feature-dot"></span>Connected the service to an external REST Incentive API via RestTemplate and exposed a REST endpoint for querying user balances through a Spring controller.</li>
+          <li><span className="feature-dot"></span>Verified system behavior using Maven test suites and debugger-driven inspection across message ingestion, database operations, and external API calls.</li>
+        </ul>
+        <div className="project-tech-stack">
+          <span className="project-tag">Apache Kafka</span>
+          <span className="project-tag">Spring Boot</span>
+          <span className="project-tag">Spring Data JPA</span>
+          <span className="project-tag">H2</span>
+          <span className="project-tag">RestTemplate</span>
+          <span className="project-tag">Maven</span>
+        </div>
+      </div>
+      <div className="project-metrics">
+        <div className="metric-item">
+          <div className="metric-label">issued by</div>
+          <div className="metric-value" style={{fontSize:'16px'}}>Forage<span>platform</span></div>
+        </div>
+        <div className="metric-item">
+          <div className="metric-label">completed</div>
+          <div className="metric-value" style={{fontSize:'16px'}}>July<span>2026</span></div>
+        </div>
+      </div>
+    </div>
+    <div className="project-footer">
+      <span className="btn-primary" style={{fontSize:'13px',padding:'9px 18px',cursor:'default'}}>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="8" r="6"/><path d="M9 14l-2 7 5-3 5 3-2-7"/></svg>
+        Verification Code: 6a4f876095b5502cbe22dd34
+      </span>
     </div>
   </div>
 </section>
@@ -739,6 +794,33 @@ function App() {
 
 
 
+<section id="education">
+  <div className="grid-bg"></div>
+  <div className="section-label">Academics</div>
+  <h2 className="section-title fade-up">Education</h2>
+  <div className="certs-grid fade-up">
+    <div className="cert-card">
+      <div className="cert-icon java">🎓</div>
+      <div className="cert-info">
+        <div className="cert-title">Master of Computer Applications (MCA)</div>
+        <div className="cert-issuer">JSS Academy of Technical Education, Noida</div>
+        <div className="cert-id">2024–2026 · CGPA: 7.82 / 10.0</div>
+        <span className="cert-badge">Final Year</span>
+      </div>
+    </div>
+    <div className="cert-card">
+      <div className="cert-icon hr">🎓</div>
+      <div className="cert-info">
+        <div className="cert-title">Bachelor of Computer Applications (BCA)</div>
+        <div className="cert-issuer">Prof. Rajendra Singh University, Prayagraj</div>
+        <div className="cert-id">2021–2024 · CGPA: 7.23 / 10.0</div>
+        <span className="cert-badge">Graduated</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
 <section id="certs">
   <div className="grid-bg"></div>
   <div className="section-label">Credentials</div>
@@ -762,15 +844,6 @@ function App() {
         <span className="cert-badge">Verified ↗</span>
       </div>
     </a>
-    <div className="cert-card">
-      <div className="cert-icon java">🎓</div>
-      <div className="cert-info">
-        <div className="cert-title">Master of Computer Applications</div>
-        <div className="cert-issuer">JSS Academy of Technical Education, Noida</div>
-        <div className="cert-id">Batch: 2024–2026</div>
-        <span className="cert-badge">Final Year</span>
-      </div>
-    </div>
 
   </div>
 </section>
